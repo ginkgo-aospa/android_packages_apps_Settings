@@ -94,6 +94,11 @@ import com.android.settings.connecteddevice.NfcAndPaymentFragment;
 import com.android.settings.connecteddevice.PreviouslyConnectedDeviceDashboardFragment;
 import com.android.settings.connecteddevice.stylus.StylusUsiDetailsFragment;
 import com.android.settings.connecteddevice.usb.UsbDetailsFragment;
+import com.android.settings.custom.spoofing.GameSpoofing;
+import com.android.settings.custom.spoofing.PlayIntegrityFix;
+import com.android.settings.custom.spoofing.SpoofSettings;
+import com.android.settings.custom.spoofing.TrickyStore;
+import com.android.settings.custom.spoofing.TrickyStoreAppSettings;
 import com.android.settings.datausage.DataSaverSummary;
 import com.android.settings.datausage.DataUsageList;
 import com.android.settings.datausage.DataUsageSummary;
@@ -207,6 +212,8 @@ import com.android.settings.support.SupportDashboardActivity;
 import com.android.settings.system.ResetDashboardFragment;
 import com.android.settings.system.ShadePanelsFragment;
 import com.android.settings.system.SystemDashboardFragment;
+import com.android.settings.system.spoofing.AdvancedAppSpoofSettings;
+import com.android.settings.system.spoofing.UserSelectedAppSpoofSettings;
 import com.android.settings.tts.TextToSpeechSettings;
 import com.android.settings.users.UserSettings;
 import com.android.settings.vpn2.VpnSettings;
@@ -434,6 +441,13 @@ public class SettingsGateway {
             SummarizationPreferenceFragment.class.getName(),
             SafetyCenterFragment.class.getName(),
             SafetyCenterQsFragment.class.getName(),
+            SpoofSettings.class.getName(),
+            PlayIntegrityFix.class.getName(),
+            TrickyStore.class.getName(),
+            TrickyStoreAppSettings.class.getName(),
+            GameSpoofing.class.getName(),
+            AdvancedAppSpoofSettings.class.getName(),
+            UserSelectedAppSpoofSettings.class.getName(),
     };
 
     public static final String[] SETTINGS_FOR_RESTRICTED = {
